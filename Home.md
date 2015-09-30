@@ -3,7 +3,7 @@
 - Začátek roku
 
 15.9 2015 - Druhý příspěvek 
-- Začínám
+- První test
 
 24.9 2015 - Třetí příspěvek 
 - Instalace Ubuntu ve Virtualboxu - Problém s VT-x/AMD-v virtualizací
