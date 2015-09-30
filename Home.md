@@ -14,7 +14,7 @@
                          
 - Instalace GNOME-desktop
 
-25 - 28 .9 2015 - Čtvrtý příspěvek 
+25 - 29 .9 2015 - Čtvrtý příspěvek 
 - Stránky infradead jsou offline
 
 
