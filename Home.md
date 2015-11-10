@@ -14,7 +14,24 @@
                          
 - Instalace GNOME-desktop
 
-25 - 29 .9 2015 - Čtvrtý příspěvek 
+25 - 29 . 9  2015 - Čtvrtý příspěvek 
 - Stránky infradead jsou offline
+
+10 . 10  2015 - Pátý příspěvěk
+
+- Komplikace s kompilací na Ubuntu 14.04
+- Instalace Debianu Jessie
+- Chybějící GNUTLS
+- Kompilace a instalace GNUTLS
+
+27 . 10  2015
+
+- Problém s PKG-Config a zase GNUTLS
+- Nainstalován PKG-Config a problém s GNUTLS byl vyřešen 
+
+10.11 2015
+FALLOUT 4
+
+
 
 
