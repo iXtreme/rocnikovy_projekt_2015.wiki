@@ -30,7 +30,7 @@
 - Nainstalován PKG-Config a problém s GNUTLS byl vyřešen 
 
 10.11 2015
-FALLOUT 4
+
 
 
 
